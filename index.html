@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rietveld — Composition-first layout engine</title>
+  <meta name="description" content="Rietveld turns design intent into structured, responsive grids. A composition-first layout engine for teams who care about how things line up." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Rietveld home">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__cell brand__cell--red"></span>
+          <span class="brand__cell brand__cell--blue"></span>
+          <span class="brand__cell brand__cell--yellow"></span>
+          <span class="brand__cell"></span>
+        </span>
+        <span class="brand__word">RIETVELD</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#composition">Composition</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#metrics">Metrics</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--ghost" href="#pricing">Sign in</a>
+        <a class="btn btn--primary" href="#cta">Start building</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero container">
+      <div class="hero__copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>Layout engine · v3.0</p>
+        <h1 class="hero__title">Design intent,<br />resolved into a<br /><span class="mark mark--red">grid</span>.</h1>
+        <p class="hero__lede">
+          Rietveld reads your composition rules and resolves them into responsive,
+          deterministic layouts. No magic numbers, no guesswork — structure you can
+          read at a glance.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary btn--lg" href="#cta">Start building</a>
+          <a class="btn btn--ghost btn--lg" href="#composition">See a composition</a>
+        </div>
+        <dl class="hero__facts">
+          <div><dt>Resolve time</dt><dd>4.1ms</dd></div>
+          <div><dt>Breakpoints</dt><dd>∞</dd></div>
+          <div><dt>Runtime cost</dt><dd>0kb</dd></div>
+        </dl>
+      </div>
+
+      <!-- Mondrian-style composition block -->
+      <div class="hero__art" aria-hidden="true" data-reveal>
+        <div class="comp">
+          <div class="comp__a comp__fill--red"></div>
+          <div class="comp__b"></div>
+          <div class="comp__c comp__fill--blue"></div>
+          <div class="comp__d comp__fill--yellow"></div>
+          <div class="comp__e"></div>
+          <div class="comp__f comp__fill--blue"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TRUST BAR ===================== -->
+    <section class="trust container" aria-label="Trusted by">
+      <p class="trust__label">Composition-first teams at</p>
+      <ul class="trust__list">
+        <li>NEOPLAST</li>
+        <li>DE&nbsp;8</li>
+        <li>BAUHAUS&nbsp;CO</li>
+        <li>VANTONGERLOO</li>
+        <li>SCHRÖDER</li>
+      </ul>
+    </section>
+
+    <!-- ===================== FEATURES (asymmetric zig-zag) ===================== -->
+    <section class="features container" id="features">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>What it does</p>
+        <h2 class="section-title">Three primitives. One structure.</h2>
+      </header>
+
+      <div class="features__grid">
+        <article class="card card--wide card--accent-red" data-reveal>
+          <span class="card__index">01</span>
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </span>
+          <h3 class="card__title">Declarative grids</h3>
+          <p class="card__body">
+            Describe the relationships — spans, ratios, anchors — and let the engine
+            place every cell. The result is the same on every render, every viewport.
+          </p>
+        </article>
+
+        <article class="card card--accent-blue" data-reveal>
+          <span class="card__index">02</span>
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M4 4h16v16H4z"/><path d="M4 10h16M10 4v16"/></svg>
+          </span>
+          <h3 class="card__title">Bold by default</h3>
+          <p class="card__body">
+            Two-pixel rules and primary blocks keep hierarchy obvious without
+            decoration.
+          </p>
+        </article>
+
+        <article class="card card--accent-yellow" data-reveal>
+          <span class="card__index">03</span>
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M3 12h6l2 6 4-14 2 8h4"/></svg>
+          </span>
+          <h3 class="card__title">Deterministic</h3>
+          <p class="card__body">
+            Resolved at build time. Zero runtime layout shift, zero cumulative jank.
+          </p>
+        </article>
+
+        <article class="card card--tall card--invert" data-reveal>
+          <span class="card__index">04</span>
+          <span class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg>
+          </span>
+          <h3 class="card__title">Asymmetry on purpose</h3>
+          <p class="card__body">
+            Balance without symmetry. Rietveld weights regions by visual mass, not by
+            equal columns — so layouts feel composed, not poured into a template.
+          </p>
+          <pre class="card__code"><code>grid:
+  red    span 2x3
+  blue   span 1x1
+  yellow anchor SE</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== COMPOSITION SHOWCASE ===================== -->
+    <section class="composition" id="composition">
+      <div class="container composition__inner">
+        <div class="composition__copy" data-reveal>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__tick"></span>Live composition</p>
+          <h2 class="section-title">Move a rule. Watch it resolve.</h2>
+          <p class="composition__body">
+            Every block on the right is positioned by a single constraint. Change the
+            constraint and the whole field re-balances — never overlapping, never
+            overflowing.
+          </p>
+          <ul class="checklist">
+            <li>Strong grid layout</li>
+            <li>Bold black lines</li>
+            <li>Blocks of primary color</li>
+            <li>Asymmetrical balance</li>
+          </ul>
+        </div>
+        <div class="composition__art" aria-hidden="true" data-reveal>
+          <div class="board">
+            <div class="board__cell board__cell--r1"></div>
+            <div class="board__cell board__cell--r2 fill-yellow"></div>
+            <div class="board__cell board__cell--r3 fill-blue"></div>
+            <div class="board__cell board__cell--r4"></div>
+            <div class="board__cell board__cell--r5 fill-red"></div>
+            <div class="board__cell board__cell--r6"></div>
+            <div class="board__cell board__cell--r7 fill-blue"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== METRICS ===================== -->
+    <section class="metrics container" id="metrics">
+      <header class="section-head section-head--center" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>By the numbers</p>
+        <h2 class="section-title">Structure, measured.</h2>
+      </header>
+      <div class="metrics__grid">
+        <div class="metric metric--red" data-reveal>
+          <span class="metric__value">4.1<span class="metric__unit">ms</span></span>
+          <span class="metric__label">Median resolve time</span>
+        </div>
+        <div class="metric metric--blue" data-reveal>
+          <span class="metric__value">0.00</span>
+          <span class="metric__label">Cumulative layout shift</span>
+        </div>
+        <div class="metric metric--yellow" data-reveal>
+          <span class="metric__value">12k<span class="metric__unit">+</span></span>
+          <span class="metric__label">Compositions shipped</span>
+        </div>
+        <div class="metric" data-reveal>
+          <span class="metric__value">99.9<span class="metric__unit">%</span></span>
+          <span class="metric__label">Render determinism</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRICING ===================== -->
+    <section class="pricing container" id="pricing">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>Pricing</p>
+        <h2 class="section-title">Pick a plane.</h2>
+      </header>
+      <div class="pricing__grid">
+        <article class="plan" data-reveal>
+          <h3 class="plan__name">Sketch</h3>
+          <p class="plan__price">$0<span>/mo</span></p>
+          <p class="plan__note">For solo compositions and experiments.</p>
+          <ul class="plan__feats">
+            <li>Up to 3 grids</li>
+            <li>Community templates</li>
+            <li>Build-time resolve</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#cta">Start free</a>
+        </article>
+
+        <article class="plan plan--featured" data-reveal>
+          <span class="plan__flag">Most chosen</span>
+          <h3 class="plan__name">Studio</h3>
+          <p class="plan__price">$24<span>/mo</span></p>
+          <p class="plan__note">For teams shipping real product surfaces.</p>
+          <ul class="plan__feats">
+            <li>Unlimited grids</li>
+            <li>Shared constraint library</li>
+            <li>CI resolve checks</li>
+            <li>Light &amp; dark planes</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="#cta">Start 14-day trial</a>
+        </article>
+
+        <article class="plan" data-reveal>
+          <h3 class="plan__name">Atelier</h3>
+          <p class="plan__price">$80<span>/mo</span></p>
+          <p class="plan__note">For design systems at scale.</p>
+          <ul class="plan__feats">
+            <li>Everything in Studio</li>
+            <li>Custom primitives</li>
+            <li>SSO &amp; audit log</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#cta">Talk to us</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta" id="cta">
+      <div class="container cta__inner" data-reveal>
+        <div class="cta__copy">
+          <h2 class="cta__title">Lay it out once.<br />Trust it everywhere.</h2>
+          <p class="cta__lede">Free to start. No card. Composition is the only requirement.</p>
+        </div>
+        <form class="cta__form" onsubmit="return false">
+          <label class="field">
+            <span class="field__label">Work email</span>
+            <input class="field__input" type="email" name="email" placeholder="you@studio.com" required />
+          </label>
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Request access</button>
+          <p class="cta__fineprint">By requesting access you agree to the composition terms.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Rietveld home">
+          <span class="brand__mark" aria-hidden="true">
+            <span class="brand__cell brand__cell--red"></span>
+            <span class="brand__cell brand__cell--blue"></span>
+            <span class="brand__cell brand__cell--yellow"></span>
+            <span class="brand__cell"></span>
+          </span>
+          <span class="brand__word">RIETVELD</span>
+        </a>
+        <p class="footer__tag">Composition-first layout engine.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#composition">Composition</a>
+          <a href="#pricing">Pricing</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#top">About</a>
+          <a href="#top">Manifesto</a>
+          <a href="#top">Careers</a>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <a href="#top">Docs</a>
+          <a href="#top">Changelog</a>
+          <a href="#top">Status</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__base">
+      <p>© 2026 Rietveld Labs. Built on a grid.</p>
+      <p class="footer__meta">lat 52.0907 · lon 5.1214 · utrecht</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
