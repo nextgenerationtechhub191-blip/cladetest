@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mondriaan — Composition for your data</title>
+  <meta name="description" content="Mondriaan is a grid-native analytics workspace. Arrange metrics like blocks. See balance, not noise." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a class="brand" href="#main" aria-label="Mondriaan home">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__sq brand__sq--red"></span>
+          <span class="brand__sq brand__sq--blue"></span>
+          <span class="brand__sq brand__sq--yellow"></span>
+        </span>
+        <span class="brand__word">MONDRIAAN</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#features">Composition</a>
+        <a href="#grid">The Grid</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="#signin">Sign in</a>
+        <a class="btn btn--primary" href="#start">Start free</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid">
+        <!-- Asymmetric composition: text block spans left, color blocks fill right -->
+        <div class="hero__copy">
+          <p class="eyebrow"><span class="eyebrow__tick"></span>Analytics, arranged</p>
+          <h1 id="hero-title" class="hero__title">
+            Your metrics,<br />
+            <span class="hero__title--red">composed</span> into<br />
+            a single plane.
+          </h1>
+          <p class="hero__lede">
+            Mondriaan turns scattered dashboards into one structured surface.
+            Drag metrics into blocks, lock them to the grid, and read balance
+            at a glance — no clutter, no decoration, just composition.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="#start">Start free</a>
+            <a class="btn btn--ghost btn--lg" href="#demo">Watch the build →</a>
+          </div>
+          <p class="hero__meta">No card required · 14-day trial · Cancel anytime</p>
+        </div>
+
+        <!-- Mondrian-style composition panel -->
+        <div class="hero__art" aria-hidden="true">
+          <div class="comp">
+            <div class="comp__cell comp__cell--a comp__cell--yellow"></div>
+            <div class="comp__cell comp__cell--b"></div>
+            <div class="comp__cell comp__cell--c comp__cell--blue"></div>
+            <div class="comp__cell comp__cell--d comp__cell--red"></div>
+            <div class="comp__cell comp__cell--e"></div>
+            <div class="comp__cell comp__cell--f"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOGO / STAT STRIP ============ -->
+    <section class="strip" aria-label="By the numbers">
+      <div class="strip__item">
+        <span class="strip__num">12<span class="strip__unit">col</span></span>
+        <span class="strip__label">native grid engine</span>
+      </div>
+      <div class="strip__item strip__item--blue">
+        <span class="strip__num">0<span class="strip__unit">ms</span></span>
+        <span class="strip__label">layout reflow on resize</span>
+      </div>
+      <div class="strip__item">
+        <span class="strip__num">240<span class="strip__unit">k</span></span>
+        <span class="strip__label">blocks placed this week</span>
+      </div>
+      <div class="strip__item strip__item--yellow">
+        <span class="strip__num">99.9<span class="strip__unit">%</span></span>
+        <span class="strip__label">uptime, last 90 days</span>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES (zig-zag asymmetric) ============ -->
+    <section id="features" class="section features" aria-labelledby="features-title">
+      <header class="section__head">
+        <p class="eyebrow"><span class="eyebrow__tick eyebrow__tick--blue"></span>Composition</p>
+        <h2 id="features-title" class="section__title">Three primaries. One structure.</h2>
+      </header>
+
+      <article class="feature feature--left">
+        <div class="feature__block feature__block--red">
+          <span class="feature__index">01</span>
+        </div>
+        <div class="feature__body">
+          <h3>Snap metrics to the grid</h3>
+          <p>
+            Every widget locks to a 12-column lattice. Nothing floats, nothing
+            overlaps. Move one block and the rest hold their relationships — the
+            composition stays balanced by construction.
+          </p>
+          <a class="link" href="#grid">See the grid model →</a>
+        </div>
+      </article>
+
+      <article class="feature feature--right">
+        <div class="feature__body">
+          <h3>Color is meaning, not decoration</h3>
+          <p>
+            Assign red to risk, blue to flow, yellow to opportunity. Thresholds
+            paint blocks automatically, so a glance reads like a painting: where
+            the weight sits, where the tension is.
+          </p>
+          <a class="link" href="#pricing">Map your palette →</a>
+        </div>
+        <div class="feature__block feature__block--blue">
+          <span class="feature__index">02</span>
+        </div>
+      </article>
+
+      <article class="feature feature--left">
+        <div class="feature__block feature__block--yellow">
+          <span class="feature__index feature__index--dark">03</span>
+        </div>
+        <div class="feature__body">
+          <h3>Share a plane, not a PDF</h3>
+          <p>
+            Publish a composition as a live URL. Teammates see the same grid,
+            the same lines, the same state — updating in place. Asymmetry by
+            design; consistency by default.
+          </p>
+          <a class="link" href="#start">Invite your team →</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ GRID SHOWCASE ============ -->
+    <section id="grid" class="section grid-show" aria-labelledby="grid-title">
+      <div class="grid-show__inner">
+        <div class="grid-show__copy">
+          <p class="eyebrow"><span class="eyebrow__tick eyebrow__tick--yellow"></span>The Grid</p>
+          <h2 id="grid-title" class="section__title">Built on bold lines.</h2>
+          <p>
+            The plane is divided by 2px black rules — the same structural lines
+            Neoplasticism used to find balance. Your data fills the regions
+            between them. Subtract until only structure remains.
+          </p>
+          <ul class="checklist">
+            <li>Strong 12-column grid layout</li>
+            <li>Asymmetrical, intentional balance</li>
+            <li>Sharp corners — no rounding</li>
+            <li>Primary color blocks only</li>
+          </ul>
+        </div>
+        <div class="grid-show__art" aria-hidden="true">
+          <div class="mosaic">
+            <div class="mosaic__c mosaic__c--1 mosaic__c--red"></div>
+            <div class="mosaic__c mosaic__c--2"></div>
+            <div class="mosaic__c mosaic__c--3 mosaic__c--blue"></div>
+            <div class="mosaic__c mosaic__c--4 mosaic__c--yellow"></div>
+            <div class="mosaic__c mosaic__c--5"></div>
+            <div class="mosaic__c mosaic__c--6"></div>
+            <div class="mosaic__c mosaic__c--7 mosaic__c--blue"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section id="pricing" class="section pricing" aria-labelledby="pricing-title">
+      <header class="section__head">
+        <p class="eyebrow"><span class="eyebrow__tick"></span>Pricing</p>
+        <h2 id="pricing-title" class="section__title">Plain structure, plain price.</h2>
+      </header>
+
+      <div class="plans">
+        <article class="plan">
+          <h3 class="plan__name">Sketch</h3>
+          <p class="plan__price"><span class="plan__amt">$0</span><span class="plan__per">/mo</span></p>
+          <p class="plan__note">For a single composition.</p>
+          <ul class="plan__list">
+            <li>1 plane</li>
+            <li>12-column grid</li>
+            <li>3 primary palettes</li>
+            <li>Community support</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#start">Start sketching</a>
+        </article>
+
+        <article class="plan plan--feature">
+          <span class="plan__tag">Most balanced</span>
+          <h3 class="plan__name">Studio</h3>
+          <p class="plan__price"><span class="plan__amt">$24</span><span class="plan__per">/mo</span></p>
+          <p class="plan__note">For teams that compose daily.</p>
+          <ul class="plan__list">
+            <li>Unlimited planes</li>
+            <li>Live shared URLs</li>
+            <li>Threshold auto-paint</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="#start">Start free trial</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__name">Atelier</h3>
+          <p class="plan__price"><span class="plan__amt">$80</span><span class="plan__per">/mo</span></p>
+          <p class="plan__note">For the whole organization.</p>
+          <ul class="plan__list">
+            <li>SSO &amp; audit log</li>
+            <li>Custom grid rules</li>
+            <li>API &amp; webhooks</li>
+            <li>Dedicated engineer</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#start">Talk to us</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CTA BANNER ============ -->
+    <section id="start" class="cta" aria-labelledby="cta-title">
+      <div class="cta__inner">
+        <div class="cta__bar cta__bar--red" aria-hidden="true"></div>
+        <div class="cta__bar cta__bar--blue" aria-hidden="true"></div>
+        <div class="cta__bar cta__bar--yellow" aria-hidden="true"></div>
+        <div class="cta__copy">
+          <h2 id="cta-title" class="cta__title">Stop arranging dashboards.<br />Start composing.</h2>
+          <p>Build your first plane in under five minutes.</p>
+          <a class="btn btn--primary btn--lg" href="#signup">Create your workspace</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="foot" role="contentinfo">
+    <div class="foot__inner">
+      <div class="foot__brand">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__sq brand__sq--red"></span>
+          <span class="brand__sq brand__sq--blue"></span>
+          <span class="brand__sq brand__sq--yellow"></span>
+        </span>
+        <p class="foot__tag">Composition for your data.</p>
+      </div>
+      <nav class="foot__col" aria-label="Product">
+        <h4>Product</h4>
+        <a href="#features">Composition</a>
+        <a href="#grid">The Grid</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <nav class="foot__col" aria-label="Company">
+        <h4>Company</h4>
+        <a href="#about">About</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <nav class="foot__col" aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="#privacy">Privacy</a>
+        <a href="#terms">Terms</a>
+        <a href="#status">Status</a>
+      </nav>
+    </div>
+    <div class="foot__base">
+      <span class="foot__copy">© 2026 Mondriaan Labs</span>
+      <span class="foot__mono">built on a 12-column grid</span>
+    </div>
+  </footer>
+</body>
+</html>
