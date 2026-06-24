@@ -4,13 +4,24 @@ A landing page built to the **De Stijl Abstrato** design system — geometric,
 minimalist, structured neoplasticism: primary red/blue/yellow blocks, bold
 black rules, sharp corners, and asymmetric grid composition.
 
-The demo product is **Rietveld**, a fictional composition-first layout engine.
+## Pages
+
+Two self-contained landing pages, both built to the same design system:
+
+1. **`index.html`** — **Rietveld**, a fictional composition-first layout engine (SaaS).
+   Nav, asymmetric hero, zig-zag features, composition showcase, metrics, pricing, CTA, footer.
+2. **`conference/index.html`** — **GRID 2026**, a fictional design conference (event).
+   Poster hero with ticker, facts bar, speaker grid, two-day program, ticket tiers, venue map, CTA, footer.
 
 ## Files
 
-- `index.html` — page structure (nav, asymmetric hero, zig-zag features, composition showcase, metrics, pricing, CTA, footer)
-- `styles.css` — design tokens + all styling. Light/dark planes via `[data-theme]`
-- `main.js` — theme toggle (persisted) and staggered scroll-reveal animations
+- `index.html` / `styles.css` / `main.js` — the Rietveld landing page
+- `conference/` — the GRID 2026 landing page (same structure, self-contained)
+- `components/button.html` — standalone primary button component (DESIGN.md §11)
+
+`styles.css` holds design tokens + all styling, with light/dark planes via
+`[data-theme]`. `main.js` provides a persisted theme toggle and staggered
+scroll-reveal animations (transform/opacity only).
 
 ## Run
 

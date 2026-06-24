@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRID 2026 — A Conference on Structure &amp; Composition</title>
+  <meta name="description" content="GRID 2026: two days on structure, systems, and composition. Talks, workshops, and one very large grid. Utrecht, 14–15 November 2026." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="GRID 2026 home">
+        <span class="brand__mark" aria-hidden="true">
+          <span class="brand__cell brand__cell--red"></span>
+          <span class="brand__cell brand__cell--blue"></span>
+          <span class="brand__cell brand__cell--yellow"></span>
+          <span class="brand__cell"></span>
+        </span>
+        <span class="brand__word">GRID<span class="brand__year">/26</span></span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#program">Program</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#tickets">Tickets</a>
+        <a href="#venue">Venue</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="btn btn--primary" href="#tickets">Get tickets</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO (poster) ===================== -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow__tick"></span>14–15 November 2026 · Utrecht</p>
+          <h1 class="hero__title">
+            <span class="hero__line">A conference</span>
+            <span class="hero__line">on <span class="mark mark--red">structure</span></span>
+            <span class="hero__line">&amp; composition</span>
+          </h1>
+          <p class="hero__lede">
+            Two days, twelve talks, four workshops, and one very large grid. For
+            people who believe how things line up is a feature, not an afterthought.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="#tickets">Get tickets</a>
+            <a class="btn btn--ghost btn--lg" href="#program">See the program</a>
+          </div>
+        </div>
+
+        <!-- Poster composition block -->
+        <aside class="hero__poster" aria-hidden="true" data-reveal>
+          <div class="poster">
+            <div class="poster__a poster__fill--blue"></div>
+            <div class="poster__b"></div>
+            <div class="poster__c poster__fill--yellow"></div>
+            <div class="poster__d poster__fill--red"></div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- ticker -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <span>STRUCTURE</span><span class="ticker__dot"></span>
+          <span>SYSTEMS</span><span class="ticker__dot"></span>
+          <span>COMPOSITION</span><span class="ticker__dot"></span>
+          <span>TYPOGRAPHY</span><span class="ticker__dot"></span>
+          <span>GRIDS</span><span class="ticker__dot"></span>
+          <span>STRUCTURE</span><span class="ticker__dot"></span>
+          <span>SYSTEMS</span><span class="ticker__dot"></span>
+          <span>COMPOSITION</span><span class="ticker__dot"></span>
+          <span>TYPOGRAPHY</span><span class="ticker__dot"></span>
+          <span>GRIDS</span><span class="ticker__dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FACTS ===================== -->
+    <section class="facts container" aria-label="At a glance">
+      <div class="fact fact--red" data-reveal>
+        <span class="fact__value">2</span>
+        <span class="fact__label">Days</span>
+      </div>
+      <div class="fact fact--blue" data-reveal>
+        <span class="fact__value">12</span>
+        <span class="fact__label">Talks</span>
+      </div>
+      <div class="fact fact--yellow" data-reveal>
+        <span class="fact__value">04</span>
+        <span class="fact__label">Workshops</span>
+      </div>
+      <div class="fact" data-reveal>
+        <span class="fact__value">600</span>
+        <span class="fact__label">Seats</span>
+      </div>
+    </section>
+
+    <!-- ===================== SPEAKERS ===================== -->
+    <section class="speakers container" id="speakers">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>Speakers</p>
+        <h2 class="section-title">Twelve people who think in grids.</h2>
+      </header>
+
+      <ul class="speakers__grid">
+        <li class="speaker speaker--lead" data-reveal>
+          <div class="speaker__photo">
+            <img src="https://picsum.photos/seed/grid-lead/640/640?grayscale" alt="Portrait of Truus van Doesburg" loading="lazy" width="640" height="640" />
+            <span class="speaker__tag speaker__tag--red">Keynote</span>
+          </div>
+          <div class="speaker__meta">
+            <h3 class="speaker__name">Truus van Doesburg</h3>
+            <p class="speaker__role">Principal, Neoplast Studio</p>
+            <p class="speaker__talk">“The grid is an argument: composition as a way of reasoning.”</p>
+          </div>
+        </li>
+
+        <li class="speaker" data-reveal>
+          <div class="speaker__photo">
+            <img src="https://picsum.photos/seed/grid-2/480/480?grayscale" alt="Portrait of Bart Huszár" loading="lazy" width="480" height="480" />
+            <span class="speaker__tag speaker__tag--blue">Talk</span>
+          </div>
+          <div class="speaker__meta">
+            <h3 class="speaker__name">Bart Huszár</h3>
+            <p class="speaker__role">Design systems, De 8</p>
+          </div>
+        </li>
+
+        <li class="speaker" data-reveal>
+          <div class="speaker__photo">
+            <img src="https://picsum.photos/seed/grid-3/480/480?grayscale" alt="Portrait of Mira Rietveld" loading="lazy" width="480" height="480" />
+            <span class="speaker__tag speaker__tag--yellow">Workshop</span>
+          </div>
+          <div class="speaker__meta">
+            <h3 class="speaker__name">Mira Rietveld</h3>
+            <p class="speaker__role">Typography lead, Schröder</p>
+          </div>
+        </li>
+
+        <li class="speaker" data-reveal>
+          <div class="speaker__photo">
+            <img src="https://picsum.photos/seed/grid-4/480/480?grayscale" alt="Portrait of Theo Vantongerloo" loading="lazy" width="480" height="480" />
+            <span class="speaker__tag speaker__tag--blue">Talk</span>
+          </div>
+          <div class="speaker__meta">
+            <h3 class="speaker__name">Theo Vantongerloo</h3>
+            <p class="speaker__role">Motion &amp; systems, Bauhaus Co</p>
+          </div>
+        </li>
+
+        <li class="speaker" data-reveal>
+          <div class="speaker__photo">
+            <img src="https://picsum.photos/seed/grid-5/480/480?grayscale" alt="Portrait of Lena Kok" loading="lazy" width="480" height="480" />
+            <span class="speaker__tag speaker__tag--red">Talk</span>
+          </div>
+          <div class="speaker__meta">
+            <h3 class="speaker__name">Lena Kok</h3>
+            <p class="speaker__role">Research, Vantongerloo Lab</p>
+          </div>
+        </li>
+      </ul>
+      <p class="speakers__more" data-reveal>+ 7 more announced monthly. <a href="#tickets">Hold your seat →</a></p>
+    </section>
+
+    <!-- ===================== PROGRAM ===================== -->
+    <section class="program" id="program">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__tick"></span>Program</p>
+          <h2 class="section-title">Two days, blocked out.</h2>
+        </header>
+
+        <div class="program__days">
+          <article class="day" data-reveal>
+            <header class="day__head">
+              <span class="day__index">Day 01</span>
+              <h3 class="day__title">Structure</h3>
+              <span class="day__date">Sat 14 Nov</span>
+            </header>
+            <ol class="agenda">
+              <li class="agenda__row"><span class="agenda__time">09:30</span><span class="agenda__what">Doors &amp; coffee</span><span class="agenda__tag agenda__tag--yellow">Break</span></li>
+              <li class="agenda__row"><span class="agenda__time">10:00</span><span class="agenda__what">Keynote — The grid is an argument</span><span class="agenda__tag agenda__tag--red">Talk</span></li>
+              <li class="agenda__row"><span class="agenda__time">11:15</span><span class="agenda__what">Constraints over coordinates</span><span class="agenda__tag agenda__tag--blue">Talk</span></li>
+              <li class="agenda__row"><span class="agenda__time">13:30</span><span class="agenda__what">Workshop — Composing with primaries</span><span class="agenda__tag agenda__tag--yellow">Lab</span></li>
+              <li class="agenda__row"><span class="agenda__time">16:00</span><span class="agenda__what">Asymmetry, on purpose</span><span class="agenda__tag agenda__tag--blue">Talk</span></li>
+            </ol>
+          </article>
+
+          <article class="day" data-reveal>
+            <header class="day__head">
+              <span class="day__index">Day 02</span>
+              <h3 class="day__title">Composition</h3>
+              <span class="day__date">Sun 15 Nov</span>
+            </header>
+            <ol class="agenda">
+              <li class="agenda__row"><span class="agenda__time">09:30</span><span class="agenda__what">Coffee &amp; recap</span><span class="agenda__tag agenda__tag--yellow">Break</span></li>
+              <li class="agenda__row"><span class="agenda__time">10:00</span><span class="agenda__what">Type on a strict grid</span><span class="agenda__tag agenda__tag--red">Talk</span></li>
+              <li class="agenda__row"><span class="agenda__time">11:15</span><span class="agenda__what">Motion without breaking the rules</span><span class="agenda__tag agenda__tag--blue">Talk</span></li>
+              <li class="agenda__row"><span class="agenda__time">13:30</span><span class="agenda__what">Workshop — One very large grid</span><span class="agenda__tag agenda__tag--yellow">Lab</span></li>
+              <li class="agenda__row"><span class="agenda__time">16:30</span><span class="agenda__what">Closing panel &amp; drinks</span><span class="agenda__tag agenda__tag--red">Panel</span></li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TICKETS ===================== -->
+    <section class="tickets container" id="tickets">
+      <header class="section-head" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>Tickets</p>
+        <h2 class="section-title">Pick a seat in the grid.</h2>
+      </header>
+      <div class="tickets__grid">
+        <article class="ticket" data-reveal>
+          <h3 class="ticket__name">Single Day</h3>
+          <p class="ticket__price">€129<span>/day</span></p>
+          <p class="ticket__note">Saturday or Sunday. All talks.</p>
+          <ul class="ticket__feats">
+            <li>One conference day</li>
+            <li>All talks &amp; panels</li>
+            <li>Recordings after</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#cta">Choose day</a>
+        </article>
+
+        <article class="ticket ticket--featured" data-reveal>
+          <span class="ticket__flag">Best value</span>
+          <h3 class="ticket__name">Full Pass</h3>
+          <p class="ticket__price">€229<span>/both</span></p>
+          <p class="ticket__note">Both days. Talks, panels, and lunch.</p>
+          <ul class="ticket__feats">
+            <li>Both conference days</li>
+            <li>Reserved seating</li>
+            <li>Lunch &amp; socials</li>
+            <li>Recordings after</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="#cta">Get full pass</a>
+        </article>
+
+        <article class="ticket" data-reveal>
+          <h3 class="ticket__name">Workshop+</h3>
+          <p class="ticket__price">€349<span>/all</span></p>
+          <p class="ticket__note">Full pass plus all four workshops.</p>
+          <ul class="ticket__feats">
+            <li>Everything in Full Pass</li>
+            <li>All four workshops</li>
+            <li>Materials kit</li>
+          </ul>
+          <a class="btn btn--ghost btn--block" href="#cta">Go all in</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== VENUE ===================== -->
+    <section class="venue container" id="venue">
+      <div class="venue__copy" data-reveal>
+        <p class="eyebrow"><span class="eyebrow__tick"></span>Venue</p>
+        <h2 class="section-title">Het Raster, Utrecht.</h2>
+        <p class="venue__body">
+          A former print works turned hall, ten minutes from Utrecht Centraal.
+          High ceilings, hard floors, and — fittingly — a column grid you could
+          set your watch to.
+        </p>
+        <dl class="venue__info">
+          <div><dt>Address</dt><dd>Rasterstraat 12, 3511 Utrecht</dd></div>
+          <div><dt>Transit</dt><dd>10 min walk · Utrecht Centraal</dd></div>
+          <div><dt>Doors</dt><dd>09:30 both days</dd></div>
+        </dl>
+      </div>
+      <div class="venue__map" aria-hidden="true" data-reveal>
+        <div class="map">
+          <span class="map__road map__road--h"></span>
+          <span class="map__road map__road--v"></span>
+          <span class="map__pin"></span>
+          <span class="map__block map__block--red"></span>
+          <span class="map__block map__block--blue"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CTA ===================== -->
+    <section class="cta" id="cta">
+      <div class="container cta__inner" data-reveal>
+        <div class="cta__copy">
+          <h2 class="cta__title">Keep your seat<br />in the grid.</h2>
+          <p class="cta__lede">Drop your email for the program updates and the early-bird code.</p>
+        </div>
+        <form class="cta__form" onsubmit="return false">
+          <label class="field">
+            <span class="field__label">Email</span>
+            <input class="field__input" type="email" name="email" placeholder="you@studio.com" required />
+          </label>
+          <button class="btn btn--primary btn--lg btn--block" type="submit">Notify me</button>
+          <p class="cta__fineprint">No spam. One email a month until November.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="GRID 2026 home">
+          <span class="brand__mark" aria-hidden="true">
+            <span class="brand__cell brand__cell--red"></span>
+            <span class="brand__cell brand__cell--blue"></span>
+            <span class="brand__cell brand__cell--yellow"></span>
+            <span class="brand__cell"></span>
+          </span>
+          <span class="brand__word">GRID<span class="brand__year">/26</span></span>
+        </a>
+        <p class="footer__tag">A conference on structure &amp; composition.</p>
+      </div>
+      <nav class="footer__cols" aria-label="Footer">
+        <div>
+          <h4>Event</h4>
+          <a href="#program">Program</a>
+          <a href="#speakers">Speakers</a>
+          <a href="#tickets">Tickets</a>
+        </div>
+        <div>
+          <h4>Info</h4>
+          <a href="#venue">Venue</a>
+          <a href="#top">Code of conduct</a>
+          <a href="#top">Accessibility</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="#top">Newsletter</a>
+          <a href="#top">Sponsors</a>
+          <a href="#top">Press kit</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__base">
+      <p>© 2026 GRID Conference. Composed on a grid.</p>
+      <p class="footer__meta">utrecht · 52.0907, 5.1214</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
