@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primary Button — De Stijl Abstrato</title>
+  <meta name="description" content="Primary button component built to the De Stijl Abstrato design system." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ===================================================
+       Tokens (De Stijl Abstrato)
+       =================================================== */
+    :root {
+      --red:    #FF0000;
+      --blue:   #0000FF;
+      --blue-darken: #0000EA;   /* blue darkened ~8% for hover */
+      --yellow: #FFFF00;
+      --black:  #000000;
+      --white:  #FFFFFF;
+      --grey:   #808080;
+
+      --bg: var(--white);
+      --ink: var(--black);
+      --rule: var(--black);
+      --muted: #555;
+
+      --font: Helvetica, "Helvetica Neue", Arial, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+      --rule-w: 3px;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --dur: 240ms;
+    }
+    [data-theme="dark"] {
+      --bg: #0d0d0d;
+      --ink: var(--white);
+      --rule: var(--white);
+      --muted: #a6a6a6;
+    }
+
+    /* ===================================================
+       PRIMARY BUTTON  —  .btn-primary
+       Spec (DESIGN.md §11, reconciled to De Stijl identity):
+         · Accent color fill (primary blue)
+         · Sharp corners (De Stijl §3/§7 — overrides §11 "0.5rem")
+         · Bold 3px black rule
+         · Font weight 600
+         · Hover: 8% darken + lift + hard offset shadow
+         · Active: -1px tactile press
+         · Focus-visible: 3px offset accent ring
+         · No outer glows
+       =================================================== */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .5rem;
+
+      font-family: var(--font);
+      font-size: 1rem;
+      font-weight: 600;
+      line-height: 1;
+      letter-spacing: .01em;
+      white-space: nowrap;
+
+      padding: .8rem 1.4rem;
+      color: var(--white);
+      background: var(--blue);
+      border: var(--rule-w) solid var(--rule);
+      border-radius: 0;                 /* sharp — De Stijl */
+
+      cursor: pointer;
+      transition: transform var(--dur) var(--ease),
+                  background var(--dur) var(--ease),
+                  box-shadow var(--dur) var(--ease);
+    }
+
+    .btn-primary:hover {
+      background: var(--blue-darken);   /* 8% darken */
+      transform: translateY(-2px);      /* subtle lift */
+      box-shadow: 6px 6px 0 var(--red); /* hard De Stijl offset, no glow */
+    }
+
+    .btn-primary:active {
+      transform: translateY(-1px);      /* -1px tactile press */
+      box-shadow: 3px 3px 0 var(--red);
+    }
+
+    .btn-primary:focus-visible {
+      outline: var(--rule-w) solid var(--blue);
+      outline-offset: 3px;
+    }
+
+    .btn-primary:disabled,
+    .btn-primary[aria-disabled="true"] {
+      background: var(--grey);
+      border-color: var(--grey);
+      color: var(--white);
+      cursor: not-allowed;
+      transform: none;
+      box-shadow: none;
+      opacity: .9;
+    }
+
+    /* Icon sizing inside the button */
+    .btn-primary svg { width: 18px; height: 18px; display: block; }
+
+    /* Size modifiers */
+    .btn-primary--sm { padding: .55rem 1rem;   font-size: .875rem; }
+    .btn-primary--lg { padding: 1rem 1.8rem;   font-size: 1.125rem; }
+    .btn-primary--block { display: flex; width: 100%; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .btn-primary { transition: none; }
+      .btn-primary:hover, .btn-primary:active { transform: none; }
+    }
+
+    /* ===================================================
+       Demo scaffold (not part of the component)
+       =================================================== */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      line-height: 1.6;
+      transition: background var(--dur) var(--ease), color var(--dur) var(--ease);
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    .top {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; padding-bottom: 1.25rem; margin-bottom: 2.5rem;
+      border-bottom: 6px solid var(--rule);
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); letter-spacing: -.02em; margin: 0; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .6rem;
+      font-family: var(--mono); font-size: .8rem; letter-spacing: .08em;
+      text-transform: uppercase; color: var(--muted); margin: 0 0 .5rem;
+    }
+    .eyebrow::before { content:""; width: 14px; height: 14px; background: var(--red); border: 3px solid var(--rule); }
+    .theme-toggle {
+      font-family: var(--mono); font-size: .8rem; font-weight: 600;
+      padding: .55rem .9rem; background: transparent; color: var(--ink);
+      border: 3px solid var(--rule); cursor: pointer;
+    }
+    .theme-toggle:hover { background: var(--yellow); color: var(--black); }
+
+    .specimen {
+      border: 3px solid var(--rule);
+      padding: 2.5rem;
+      margin-bottom: 1.5rem;
+      display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center;
+    }
+    .specimen--state { gap: 2rem; }
+    .state { display: grid; gap: .75rem; justify-items: start; }
+    .state__label { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    h2 { font-size: 1.1rem; font-family: var(--mono); letter-spacing: .04em; text-transform: uppercase; margin: 2.25rem 0 .75rem; }
+    .hint { color: var(--muted); font-size: .9rem; margin: 0 0 1rem; }
+    code { font-family: var(--mono); background: var(--yellow); color: var(--black); padding: .1em .35em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <div>
+        <p class="eyebrow">Component · De Stijl Abstrato</p>
+        <h1>Primary Button</h1>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button">Toggle plane</button>
+    </header>
+
+    <h2>Default</h2>
+    <p class="hint">Accent (blue) fill, bold black rule, sharp corners, weight 600.</p>
+    <div class="specimen">
+      <button class="btn-primary" type="button">Start building</button>
+      <button class="btn-primary" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        With icon
+      </button>
+    </div>
+
+    <h2>States</h2>
+    <p class="hint">Hover the live buttons to see <code>8% darken + lift + offset</code>; press for the <code>-1px</code> tactile press; tab to a button for the focus ring.</p>
+    <div class="specimen specimen--state">
+      <div class="state">
+        <span class="state__label">Rest</span>
+        <button class="btn-primary" type="button">Request access</button>
+      </div>
+      <div class="state">
+        <span class="state__label">Disabled</span>
+        <button class="btn-primary" type="button" disabled>Request access</button>
+      </div>
+    </div>
+
+    <h2>Sizes</h2>
+    <div class="specimen">
+      <button class="btn-primary btn-primary--sm" type="button">Small</button>
+      <button class="btn-primary" type="button">Medium</button>
+      <button class="btn-primary btn-primary--lg" type="button">Large</button>
+    </div>
+
+    <h2>Full width</h2>
+    <div class="specimen">
+      <button class="btn-primary btn-primary--block" type="button">Block · 100% width</button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("themeToggle");
+      if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        root.setAttribute("data-theme", "dark");
+      }
+      btn.addEventListener("click", function () {
+        root.setAttribute("data-theme", root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+      });
+    })();
+  </script>
+</body>
+</html>
